@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café-Bar Manhattan · Los Palacios y Villafranca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <img src="logo.png" alt="Manhattan Café-Bar" class="brand-logo" />
+        <span class="brand-name">Manhattan<span class="brand-sub">café · bar</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Nosotros</a></li>
+        <li><a href="#especialidades">Carta</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&q=80&auto=format&fit=crop" alt="Café Manhattan interior" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Plaza de España · Los Palacios y Villafranca</p>
+      <h1>
+        <span class="hero-title-thin">Café-Bar</span>
+        <span class="hero-title-bold">Manhattan</span>
+      </h1>
+      <p class="hero-sub">Un rincón con encanto donde el buen café, las tartas caseras<br>y el ambiente tranquilo hacen cada visita especial.</p>
+      <div class="hero-actions">
+        <a href="#especialidades" class="btn btn-primary">Ver la Carta</a>
+        <a href="#horarios" class="btn btn-outline">Horarios</a>
+      </div>
+      <div class="hero-rating">
+        <div class="stars">★★★★★</div>
+        <span><strong>4.3 / 5</strong> · Más de 245 opiniones en Google</span>
+      </div>
+    </div>
+    <a href="#sobre" class="scroll-down" aria-label="Bajar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-imgs">
+          <div class="sobre-img-main">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80&auto=format&fit=crop" alt="Interior del café" />
+          </div>
+          <div class="sobre-img-float">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80&auto=format&fit=crop" alt="Café especial" />
+          </div>
+        </div>
+        <div class="sobre-text">
+          <p class="section-label">Nuestra historia</p>
+          <h2>En el corazón de<br>la Plaza de España</h2>
+          <p class="lead">Un establecimiento con mucho encanto y muy buen gusto, ubicado en pleno corazón de Los Palacios y Villafranca.</p>
+          <p>En Manhattan encontrarás el lugar perfecto para un desayuno tranquilo, una merienda con tartas caseras o una copa con amigos al caer la tarde. La música suave, los espacios bien distribuidos y la atención cercana hacen que cada visita sea un momento para disfrutar.</p>
+          <p>Además, apoyamos a los creadores locales a través de exposiciones de pintura y muestras de moda, convirtiendo nuestro espacio en un punto de encuentro cultural del municipio.</p>
+          <div class="badges">
+            <div class="badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span>4.3/5 en Google</span>
+            </div>
+            <div class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Terraza exterior</span>
+            </div>
+            <div class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Abierto todos los días</span>
+            </div>
+            <div class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+              <span>Pago con tarjeta</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIALIDADES -->
+  <section class="section especialidades" id="especialidades">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Lo mejor de Manhattan</p>
+        <h2>Nuestra Carta</h2>
+        <p class="section-desc">Desde el primer café de la mañana hasta la última copa de la noche, tenemos lo que necesitas.</p>
+      </div>
+      <div class="carta-tabs">
+        <button class="tab active" data-tab="desayunos">Desayunos</button>
+        <button class="tab" data-tab="tartas">Tartas & Postres</button>
+        <button class="tab" data-tab="tapas">Tapas</button>
+        <button class="tab" data-tab="copas">Copas & Cocktails</button>
+      </div>
+      <div class="carta-content">
+
+        <div class="tab-panel active" id="tab-desayunos">
+          <div class="items-grid">
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&q=80&auto=format&fit=crop" alt="Desayuno completo" />
+              </div>
+              <div class="item-info">
+                <h3>Desayuno Completo</h3>
+                <p>Café con leche, tostada con aceite y jamón, zumo natural</p>
+                <span class="price">desde 4,50 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80&auto=format&fit=crop" alt="Café especial" />
+              </div>
+              <div class="item-info">
+                <h3>Café Especial</h3>
+                <p>Nuestro café de especialidad, preparado con esmero</p>
+                <span class="price">desde 1,50 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80&auto=format&fit=crop" alt="Tostadas artesanas" />
+              </div>
+              <div class="item-info">
+                <h3>Tostadas Artesanas</h3>
+                <p>Pan de masa madre con aceite de oliva virgen extra y tomate fresco</p>
+                <span class="price">desde 2,50 €</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-tartas">
+          <div class="items-grid">
+            <div class="item-card featured">
+              <span class="item-badge">Especialidad</span>
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80&auto=format&fit=crop" alt="Tartas caseras" />
+              </div>
+              <div class="item-info">
+                <h3>Tartas Caseras de Frutas</h3>
+                <p>Elaboradas a diario con ingredientes frescos y recetas de la casa</p>
+                <span class="price">desde 3,00 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1568051243851-f9b136146e97?w=400&q=80&auto=format&fit=crop" alt="Pasteles caseros" />
+              </div>
+              <div class="item-info">
+                <h3>Pasteles del Día</h3>
+                <p>Selección diaria de dulces y bollería artesanal</p>
+                <span class="price">desde 2,00 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80&auto=format&fit=crop" alt="Postres caseros" />
+              </div>
+              <div class="item-info">
+                <h3>Postres Artesanos</h3>
+                <p>Dulces y postres elaborados con ingredientes de temporada</p>
+                <span class="price">desde 3,50 €</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-tapas">
+          <div class="items-grid">
+            <div class="item-card featured">
+              <span class="item-badge">Sorprendentes</span>
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&q=80&auto=format&fit=crop" alt="Empanadas" />
+              </div>
+              <div class="item-info">
+                <h3>Empanadas</h3>
+                <p>"Las empanadas son aquí sorprendentes" — dicen nuestros clientes</p>
+                <span class="price">desde 2,50 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=400&q=80&auto=format&fit=crop" alt="Jamón ibérico" />
+              </div>
+              <div class="item-info">
+                <h3>Jamón Ibérico</h3>
+                <p>Selección de jamón y embutidos de calidad superior</p>
+                <span class="price">desde 5,00 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400&q=80&auto=format&fit=crop" alt="Tapas variadas" />
+              </div>
+              <div class="item-info">
+                <h3>Tapas Variadas</h3>
+                <p>Selección de tapas de temporada con productos locales</p>
+                <span class="price">desde 2,00 €</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-copas">
+          <div class="items-grid">
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&q=80&auto=format&fit=crop" alt="Cócteles" />
+              </div>
+              <div class="item-info">
+                <h3>Cócteles de Autor</h3>
+                <p>Combinados creativos elaborados por nuestros baristas</p>
+                <span class="price">desde 7,00 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&q=80&auto=format&fit=crop" alt="Vinos y cervezas" />
+              </div>
+              <div class="item-info">
+                <h3>Vinos & Cervezas</h3>
+                <p>Selección de vinos andaluces y cervezas artesanas nacionales</p>
+                <span class="price">desde 2,50 €</span>
+              </div>
+            </div>
+            <div class="item-card">
+              <div class="item-img">
+                <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=400&q=80&auto=format&fit=crop" alt="Copas" />
+              </div>
+              <div class="item-info">
+                <h3>Copas & Destilados</h3>
+                <p>Amplia selección de destilados y licores para el mejor after</p>
+                <span class="price">desde 5,00 €</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-label">Nuestro espacio</p>
+        <h2>Galería</h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=600&q=80&auto=format&fit=crop" alt="Bar con ambiente" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80&auto=format&fit=crop" alt="Café de especialidad" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80&auto=format&fit=crop" alt="Tazas de café" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80&auto=format&fit=crop" alt="Café en grano" />
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80&auto=format&fit=crop" alt="Terraza exterior" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600&q=80&auto=format&fit=crop" alt="Interior acogedor" />
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS + MAPA -->
+  <section class="section horarios" id="horarios">
+    <div class="container">
+      <div class="horarios-grid">
+        <div class="horarios-info">
+          <p class="section-label">Ven a visitarnos</p>
+          <h2>Horarios & Ubicación</h2>
+          <div class="schedule">
+            <div class="schedule-row">
+              <span class="day">Lunes</span>
+              <span class="time">7:00 – 14:00</span>
+            </div>
+            <div class="schedule-row">
+              <span class="day">Martes – Viernes</span>
+              <span class="time">7:00 – 15:00 · 16:00 – 23:00</span>
+            </div>
+            <div class="schedule-row highlight">
+              <span class="day">Sábado</span>
+              <span class="time">8:00 – 00:00</span>
+            </div>
+            <div class="schedule-row highlight">
+              <span class="day">Domingo</span>
+              <span class="time">8:00 – 23:00</span>
+            </div>
+          </div>
+          <div class="location-details">
+            <div class="loc-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Plaza de España, 2<br>41720 Los Palacios y Villafranca, Sevilla</span>
+            </div>
+            <div class="loc-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+34615504060">+34 615 50 40 60</a>
+            </div>
+          </div>
+          <div class="servicios">
+            <h4>Servicios disponibles</h4>
+            <div class="servicios-list">
+              <span>Comer en local</span>
+              <span>Terraza</span>
+              <span>Para llevar</span>
+              <span>Recogida en puerta</span>
+              <span>Accesible silla de ruedas</span>
+              <span>Pago con tarjeta</span>
+            </div>
+          </div>
+        </div>
+        <div class="mapa-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3161.9!2d-5.9287494!3d37.1597979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1277dacca0bdf5%3A0xb5e6c390a207386a!2sCafeter%C3%ADa%20Manhattan!5e0!3m2!1ses!2ses!4v1"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa Cafetería Manhattan"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA CONTACTO -->
+  <section class="section contacto" id="contacto">
+    <div class="contacto-bg">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600&q=80&auto=format&fit=crop" alt="Café Manhattan ambiente" />
+      <div class="contacto-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="contacto-content">
+        <p class="section-label light">¿Quieres saber más?</p>
+        <h2>Reservas & Contacto</h2>
+        <p>Puedes llamarnos directamente o seguirnos en redes sociales para estar al día de nuestras novedades, exposiciones y eventos especiales.</p>
+        <div class="contacto-actions">
+          <a href="tel:+34615504060" class="btn btn-primary btn-large">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Llamar ahora
+          </a>
+          <div class="social-links">
+            <a href="https://www.facebook.com/p/Cafe-Bar-Manhattan-100055273670004/" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/manhattan.cafeteria/" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://twitter.com/manhattancafbar" target="_blank" rel="noopener" class="social-btn" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Manhattan" class="footer-logo" />
+          <div>
+            <p class="footer-name">Café-Bar Manhattan</p>
+            <p class="footer-tagline">Los Palacios y Villafranca · Sevilla</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#sobre">Nosotros</a>
+          <a href="#especialidades">Carta</a>
+          <a href="#galeria">Galería</a>
+          <a href="#horarios">Horarios</a>
+        </div>
+        <div class="footer-contact">
+          <p>Plaza de España, 2</p>
+          <p>41720 Los Palacios y Villafranca</p>
+          <a href="tel:+34615504060">+34 615 50 40 60</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Café-Bar Manhattan · Todos los derechos reservados</p>
+        <p class="footer-credit">Demo creada por <a href="https://nebulasyst.com" target="_blank" rel="noopener">Nebula Systems</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
